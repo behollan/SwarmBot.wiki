@@ -4,7 +4,7 @@ This page contains all the information required to install this project and buil
 Please make sure the following dependencies are installed on your system before you go any further. These can all be a little confusing to install if you've never done it before. Probably worth writing a few example programs before you go past this section so you can verify everything is installed and working properly. 
 
 * [OpenCV](https://opencv.org/) [>3.2]
-* [Boost.Org Libraries](http://www.boost.org/) [>1.65.1]
+* [Boost.Org Libraries](http://www.boost.org/) [>1.58.0]
 * [ReadLine](http://cnswww.cns.cwru.edu/php/chet/readline/rltop.html#Documentation)
   * On Debian Systems: `sudo apt-get install libreadline6 libreadline6-dev`
 
